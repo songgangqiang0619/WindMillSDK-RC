@@ -3,7 +3,6 @@
   "sdk_version": "5.11.0",
   "source_archive_sha256": "3a7d06f3ddd757b104817e404e9b7fe3bc4833a69883c09e25c732cc1440b4c6",
   "source_git_commit": "b2a61580aec14fcaebd76e90d35c8303fca209c0",
-  "ptg_version": "3.0.27",
   "artifacts": {
     "WindMillSDK": {
       "url": "https://sdkres.sigmob.cn/ToBid/ios/spm/qa/5.11.0-rc.1/3a7d06f3ddd757b1/WindMillSDK.xcframework.zip",
@@ -16,12 +15,8 @@
     "WindSDK": {
       "url": "https://sdkres.sigmob.cn/ToBid/ios/spm/qa/5.11.0-rc.1/3a7d06f3ddd757b1/WindSDK.xcframework.zip",
       "sha256": "31ec94d0db7277e90c7fb2c7c5c8bf6a33499d91bdc50ce1a3dab54814f7e3b8"
-    },
-    "WindMillPTGAdapter": {
-      "url": "https://sdkres.sigmob.cn/ToBid/ios/spm/qa/5.11.0-rc.1/3a7d06f3ddd757b1/WindMillPTGAdapter.xcframework.zip",
-      "sha256": "74a317b9f154fcc0493bdf795a89db4c464d39765200751475cfaf8129169e49"
     }
   },
   "release_channel": "rc",
-  "package_version": "5.11.0"
+  "package_version": "5.11.1"
 }
