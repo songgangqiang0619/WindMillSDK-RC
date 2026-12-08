@@ -1,21 +1,44 @@
 {
   "package": {
     "arm64_simulator": true,
-    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/708e4a3a996747c4b4a515805c6ddfa640020933de836ce872408feb8592d4de/WindMillSDK.xcframework.zip",
+    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/37e9575d3d03586d9a4870bebfc5537ea025f73e25fdc055743c1db53896925c/WindMillSDK.xcframework.zip",
     "filename": "WindMillSDK.xcframework.zip",
     "files": {
-      "Package.swift": "fd9058759d1e8a966da171390fbd8441385afdd0cd8a801b0ed410a90ef40a8e",
+      "Package.swift": "ab40c088d9c3b59b3b644575671df03ceaabf935519eae5da14e64c58ced2df1",
+      "Sources/BulukenAdapterSupport/Support.swift": "ac93b6356091d240be86f8e5365abe00dfdae6f68bdda5e7adcc14353567885b",
+      "Sources/MercuryAdapterSupport/Support.swift": "c473ce845278500044d1ce4260d082a0b1a634eb9a9a6fc93d145de0cf78fd57",
+      "Sources/OctopusAdapterSupport/Support.swift": "4affd588aaf0fc7e8fae14a979ee67c97994d44c8c4e798a7202b6718db7e55c",
       "Sources/ToBidCorePTGSupport/Support.swift": "03987d8f4849face5e71fcd70941d5a7ab8cb73d3682dbdd0161c13f1e6c2419",
       "Sources/ToBidCoreSupport/Support.swift": "fa363863833924292247266d9b962c704701dec6b41f12713f1e4769f8fbe81b"
     },
+    "optional_artifacts": [
+      {
+        "arm64_simulator": true,
+        "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/7ae5df769e85a5fcf876b570e9c2f6d938e100b456a5a262263b538e4da8f918/WindMillBulukenAdapter.xcframework.zip",
+        "filename": "WindMillBulukenAdapter.xcframework.zip",
+        "sha256": "7ae5df769e85a5fcf876b570e9c2f6d938e100b456a5a262263b538e4da8f918"
+      },
+      {
+        "arm64_simulator": true,
+        "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/78abd386d801086ed53c67263165f2a5d593dd2de0d7a77b1b39ad43cea0967b/WindMillOctopusAdapter.xcframework.zip",
+        "filename": "WindMillOctopusAdapter.xcframework.zip",
+        "sha256": "78abd386d801086ed53c67263165f2a5d593dd2de0d7a77b1b39ad43cea0967b"
+      },
+      {
+        "arm64_simulator": true,
+        "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/596ee04519c33e561fc7cb4fed47e32619ff5b2dbd5402ce6b7296bf1ccebb11/WindMillMercuryAdapter.xcframework.zip",
+        "filename": "WindMillMercuryAdapter.xcframework.zip",
+        "sha256": "596ee04519c33e561fc7cb4fed47e32619ff5b2dbd5402ce6b7296bf1ccebb11"
+      }
+    ],
     "product": "ToBidSDK",
     "repo": "WindMillSDK-RC-spm",
-    "sha256": "708e4a3a996747c4b4a515805c6ddfa640020933de836ce872408feb8592d4de",
-    "tag": "5.11.5",
+    "sha256": "37e9575d3d03586d9a4870bebfc5537ea025f73e25fdc055743c1db53896925c",
+    "tag": "5.12.0",
     "url": "https://github.com/songgangqiang0619/WindMillSDK-RC-spm.git"
   },
-  "plan_sha256": "08613c40832851706ab9b7decf974cbfc767822d322eeb93e48f1fcd025c09a4",
-  "sdk_version": "5.11.0",
-  "source_commit": "b2a61580aec14fcaebd76e90d35c8303fca209c0",
+  "plan_sha256": "a5d85d724ab863ff8d853ffd0febb6ed83b5439618995265347bcd95f69f65ed",
+  "sdk_version": "5.12.0",
+  "source_commit": "8e07d620bec9418ea837bc7082a3f15e014fb9f6",
   "status": "rc"
 }
