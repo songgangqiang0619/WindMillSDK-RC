@@ -8,10 +8,10 @@ let package = Package(
         .library(name: "ToBidSDK", targets: ["ToBidCoreSupport"])
     ],
     dependencies: [
-        .package(url: "https://github.com/sigmob-sdk/sigmob-adsdk-ios-spm.git", exact: "5.2.1")
+        .package(url: "https://github.com/sigmob-sdk/sigmob-adsdk-ios-spm.git", exact: "5.2.4")
     ],
     targets: [
-        .binaryTarget(name: "WindMillSDK", url: "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/bc191354b08fda47eecfc367cf9a93589c92b0742c71c154da93751b8eff1df1/WindMillSDK.xcframework.zip", checksum: "bc191354b08fda47eecfc367cf9a93589c92b0742c71c154da93751b8eff1df1"),
+        .binaryTarget(name: "WindMillSDK", url: "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/5eb7223c82a8b456b30257878e65dee9000e6426481ec870804df0b73f8d9495/WindMillSDK.xcframework.zip", checksum: "5eb7223c82a8b456b30257878e65dee9000e6426481ec870804df0b73f8d9495"),
         .target(name: "ToBidCoreSupport", dependencies: [
             .target(name: "WindMillSDK"),
             .product(name: "WindSDK", package: "sigmob-adsdk-ios-spm")
