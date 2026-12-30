@@ -1,4 +1,4 @@
-# WindMillSDK-RC-spm
+# WindMillSDK-RC
 
 RC tag `5.12.3` · Product `ToBidSDK`.
 
